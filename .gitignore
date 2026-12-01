@@ -1,0 +1,8 @@
+# Ignore everything
+*
+
+# White List
+!.gitignore
+!.gitattributes
+!.editorconfig
+!README.md
