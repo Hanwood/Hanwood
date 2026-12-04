@@ -1,3 +1,13 @@
+# Responsible Authorship Declaration
+
+> I use artificial intelligence at every stage of my intellectual and engineering work.
+> 
+> The involvement of AI in the creation of material does not absolve its author of responsibility for its content, including any errors it may contain.
+> 
+> Regardless of the extent of AI involvement in the creation of material published under my name, I undertake to read it in full and verify its content before publication.
+> 
+> Publishing material under my name means that I fully agree with its content as published and accept full responsibility for it.
+
 # Information Systems Engineer
 
 > Creating clarity and control through information systems engineering.
